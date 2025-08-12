@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>sua hamburgueria aqui - Cardápio Online</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ <header>
+    <nav>
+       <a href="index.html">Início</a>
+       <a href="sobre.html">Sobre</a>
+    </nav>
+    <img src="imagens/logo tipo.avif" alt="Logo Hamburgueria do DG" class="logo" />
+    <h1>hamburgueria do dg</h1>
+    <p>Peça online pelo WhatsApp de forma rápida e fácil!</p>
+  </header>
+
+  <main>
+    <div class="filtros">
+      <button data-categoria="todos" class="active">Todos</button>
+      <button data-categoria="hamburguer">Hambúrgueres</button>
+      <button data-categoria="combo">Combos</button>
+      <button data-categoria="porcao">Porções</button>
+      <button data-categoria="bebida">Bebidas</button>
+      <button data-categoria="sobremesa">Sobremesas</button>
+    </div>
+
+    <section class="cardapio">
+      <!-- Hambúrgueres -->
+      <article class="cardapio-item" data-categoria="hamburguer">
+        <img src="imagens/xburguer especial.jpg" alt="X-Burger Especial" class="cardapio-img" />
+        <div class="cardapio-info">
+          <div class="cardapio-textos">
+          <h3>X-Burger Especial</h3>
+          <small>pão de brioche, hamburgue180g, queijo, bacon, alface, cebola roxa, e molho especial</small>
+          <div class="avaliacao">⭐⭐⭐⭐⭐ (4.9)</div>
+          <p>R$ 35,00</p>
+        </div>
+         <button class="add-to-cart">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+      <article class="cardapio-item" data-categoria="hamburguer">
+        <img src="imagens/cheddar bacon.avif" alt="Cheddar Bacon" class="cardapio-img" />
+        <div class="cardapio-info">
+          <div class="cardapio-textos">
+          <h3>Cheddar Bacon</h3>
+          <small>pao de brioche, 2 hamburgue 180g, bacon, queijo e cebola caramelizada molho especial. </small>
+          <div class="avaliacao">⭐⭐⭐⭐⭐ (4.9)</div>
+          <p>R$ 40,00</p>
+        </div>
+        <button class="add-to-cart">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+      <article class="cardapio-item" data-categoria="hamburguer">
+        <img src="imagens/classico dg.avif" alt="Clássico DG" class="cardapio-img" />
+        <div class="cardapio-info">
+          <div class="cardapio-textos">
+          <h3>Clássico DG</h3>
+          <small>pao de brioche, hamburgue de 180g, ovo, alface, tomate cebola roxa e molho especial.</small>
+          <div class="avaliacao">⭐⭐⭐⭐⭐ (4.9)</div>
+          <p>R$ 30,00</p>
+        </div>
+        <button class="add-to-cart">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+
+      <!-- Combos -->
+      <article class="cardapio-item" data-categoria="combo">
+        <img src="imagens/combo hamburgue 1.webp" alt="Combo Duplo" class="cardapio-img" />
+        <div class="cardapio-info">
+          <h3>Combo Duplo</h3>
+          <div class="avaliacao">⭐⭐⭐⭐⭐ (4.9)</div>
+          <p>R$ 60,00</p>
+          <button class="add-to-cart">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+      <article class="cardapio-item" data-categoria="combo">
+        <img src="imagens/combo haMBURGUER 2.jpg" alt="Combo Completo" class="cardapio-img" />
+        <div class="cardapio-info">
+          <h3>Combo Completo</h3>
+          <div class="avaliacao">⭐⭐⭐⭐⭐ (4.9)</div>
+          <p>R$ 50,00</p>
+          <button class="add-to-cart">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+      <article class="cardapio-item" data-categoria="combo">
+        <img src="imagens/combo dg.jpg" alt="Combo Simples" class="cardapio-img" />
+        <div class="cardapio-info">
+          <h3>Combo Simples</h3>
+          <div class="avaliacao">⭐⭐⭐⭐⭐ (4.9)</div>
+          <p>R$ 40,00</p>
+          <button class="add-to-cart">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+
+      <!-- Porções -->
+      <article class="cardapio-item" data-categoria="porcao">
+        <img src="imagens/porcoesssss.jpg" alt="Batata Frita" class="cardapio-img" />
+        <div class="cardapio-info">
+          <h3>Batata Frita</h3>
+          <div class="avaliacao">⭐⭐⭐⭐⭐ (4.9)</div>
+          <p>R$ 15,00</p>
+          <button class="add-to-cart">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+      <article class="cardapio-item" data-categoria="porcao">
+        <img src="imagens/aneis de cebola.webp" alt="Onion Rings" class="cardapio-img" />
+        <div class="cardapio-info">
+          <h3>Onion Rings</h3>
+          <div class="avaliacao">⭐⭐⭐⭐⭐ (4.9)</div>
+          <p>R$ 18,00</p>
+          <button class="add-to-cart">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+
+      <!-- Bebidas -->
+      <article class="cardapio-item" data-categoria="bebida">
+        <img src="imagens/coca cola.webp" alt="Refrigerante Lata" class="cardapio-img" />
+        <div class="cardapio-info">
+          <h3>Refrigerante Lata</h3>
+          <p>R$ 8,00</p>
+          <button class="add-to-cart">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+      <article class="cardapio-item" data-categoria="bebida">
+        <img src="imagens/laranja.webp" alt="Suco Natural" class="cardapio-img" />
+        <div class="cardapio-info">
+          <h3>Suco Natural</h3>
+          <p>R$ 10,00</p>
+          <button class="add-to-cart">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+
+      <!-- Sobremesas -->
+      <article class="cardapio-item" data-categoria="sobremesa">
+        <img src="imagens/bolo de pote.webp" alt="Bolo de Pote" class="cardapio-img"/>
+        <div class="cardapio-info">
+          <h3>Bolo de Pote</h3>
+          <p>R$ 15,00</p>
+          <button class="add-to-cart">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Carrinho Modal -->
+  <div id="cart" class="cart hidden" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <h2 id="cartTitle">Meu Pedido</h2>
+    <ul id="cartItems" aria-live="polite"></ul>
+    <p id="total">Total: R$ 0,00</p>
+    <button id="sendOrder" aria-label="Enviar pedido pelo WhatsApp">Enviar pelo WhatsApp</button>
+    <button id="closeCart" aria-label="Fechar carrinho">Fechar</button>
+  </div>
+
+  <!-- Botão Flutuante do Carrinho -->
+  <button id="cartButton" aria-label="Abrir carrinho de compras">
+    🛒 <span id="cartCount">0</span>
+  </button>
+
+  <script src="script.js"></script>
+
+  <footer>
+    <div class="footer-content">
+      <span>&copy; 2025 Hamburgueria do DG. Todos os direitos reservados.</span>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/" target="_blank">Instagram</a> |
+        <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
